@@ -1,0 +1,29 @@
+Color Invert is a fast, 100% offline optical studio for Android. Invert photos, convert scanned 35mm film negatives, check WCAG color contrast, and simulate color blindness right on your phone with zero uploads, zero ads, and no internet permission.
+
+PHOTO LAB & CREATIVE DARKROOM
+- Split Curtain & X-Ray Lens: slide a live divider or circular X-ray spotlight over any photo to compare original and inverted pixels in real time
+- Full RGB Negative (255 - C) for classic photo negatives and monochrome art
+- Hue-Preserving Dark Mode: flip bright white screenshots, charts, and documents into dark mode while keeping blue, green, and brand hues recognizable
+- C-41 Color & B&W Film Negative Converter: automatic per-channel histogram stretch removes the orange film base cleanly
+- Creative Studio Presets: Sabattier Solarize with threshold slider, Prussian Blue Cyanotype, Thermal IR false-color, and custom Duotone negatives
+- Live Output RGB Histogram & 5-Color Dominant Palette Extractor (tap any swatch to copy inverted HEX)
+- Open photos from Gallery (Android Photo Picker), shoot with Camera, or share images straight into Color Invert from any app
+- Save full-resolution inverted PNGs or Before/After Split Cards directly to Pictures/ColorInvert
+
+COLORS & WCAG 2.1 ACCESSIBILITY
+- Enter a HEX code or dial RGB sliders to calculate three inverses at once: Mathematical RGB Inverse, OKLCH Perceptual Lightness Inverse (for dark themes), and 180-degree Complementary Hue
+- Tap any format to copy HEX, RGB, HSL, or OKLCH to your clipboard
+- Measure exact WCAG 2.1 AA & AAA contrast ratios (1:1 to 21:1) with a live typography preview
+- One-tap Auto-Fix to AA (4.5:1) or AAA (7:1) in OKLCH space without losing your hue
+
+COLOR BLINDNESS SIMULATOR (CVD)
+- Preview photos, UI screens, and charts across 8 vision profiles (Normal, Protanopia, Protanomaly, Deuteranopia, Deuteranomaly, Tritanopia, Tritanomaly, Achromatopsia) powered by Machado (2009) linear-RGB matrices
+- Tune severity from 0% to 100%, switch between Full Simulation and Split Compare, and save simulated PNGs
+
+NEGATIVE AFTERIMAGE ILLUSION LAB
+- Turn any colorful photo into a 15-second Spanish Castle optical illusion: stare at the center dot on the negative and watch a 100% black-and-white frame bloom in full color
+- Export a shareable 2-panel illusion PNG card straight to your gallery
+
+PRIVACY-FIRST & 100% OFFLINE
+- Open-source (MIT), zero accounts, zero watermarks, zero ads, and zero tracking SDKs
+- Requires no internet permission; every pixel and color formula runs locally in RAM

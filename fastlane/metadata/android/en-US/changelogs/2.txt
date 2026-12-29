@@ -1,0 +1,7 @@
+Initial open-source release (v1.0.1):
+- Photo Lab with live Split Curtain & circular X-Ray Spotlight Lens
+- 9 modes: Full RGB, Hue-Preserving Dark Mode, Grayscale, C-41 & B&W Film, Solarize, Cyanotype, Thermal IR, and Duotone
+- Live RGB histogram, 5-color palette extractor, and Split Card PNG export
+- HEX/OKLCH Color Inverter & WCAG 2.1 AA/AAA Auto-Fixer
+- 8-profile Machado Color Blindness Simulator & 15s Afterimage Illusion Lab
+- Fixed LTR layout for HEX codes and formulas on RTL devices

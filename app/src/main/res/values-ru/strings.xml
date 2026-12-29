@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Color Invert</string>
+    <string name="tab_photo">Фото-студия</string>
+    <string name="tab_colors">Цвета и WCAG</string>
+    <string name="tab_cvd">Дальтонизм</string>
+    <string name="tab_illusion">Иллюзия</string>
+</resources>

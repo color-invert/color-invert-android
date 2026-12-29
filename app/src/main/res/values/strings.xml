@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Color Invert</string>
+    <string name="tab_photo">Photo Lab</string>
+    <string name="tab_colors">Colors &amp; WCAG</string>
+    <string name="tab_cvd">Color Blind</string>
+    <string name="tab_illusion">Illusion Lab</string>
+</resources>
