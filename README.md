@@ -6,6 +6,7 @@ Fast, 100% offline optical and color inversion studio built with **Kotlin** and 
 - **Privacy Policy:** https://colorinvert.online/android-privacy/
 - **Package ID:** `com.colorinvert.studio`
 - **License:** MIT
+- **Download APK:** [GitHub Releases](https://github.com/color-invert/color-invert-android/releases) | [Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.colorinvert.studio%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fcolor-invert%2Fcolor-invert-android%22%2C%22author%22%3A%22Color%20Invert%22%2C%22name%22%3A%22Color%20Invert%22%7D)
 
 ## Features
 - **Photo Lab & Creative Darkroom:** Live Split Curtain and circular X-Ray Spotlight Lens, Full RGB Negative (`255 - C`), Hue-Preserving Dark Mode, Rec. 709 Grayscale, C-41 Color Film (per-channel orange mask removal), B&W Film, Sabattier Solarize, Prussian Blue Cyanotype, Thermal IR, and custom Duotone.
